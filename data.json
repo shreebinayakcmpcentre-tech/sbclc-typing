@@ -1,0 +1,288 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Sachin",
+      "email": "studentlogin315@gmail.com",
+      "passwordHash": "$2a$10$jwjcWZ72kF.GO6wgQFjsde.vDJd4ZPWMreABZ.vBBcI8McxW.0hvu",
+      "createdAt": "2026-07-22T09:10:31.857Z"
+    }
+  ],
+  "progress": [
+    {
+      "userId": 1,
+      "category": "beginner",
+      "unlockedLevel": 1,
+      "bestWpm": 0,
+      "bestAcc": 0,
+      "updatedAt": "2026-07-22T09:10:31.857Z"
+    },
+    {
+      "userId": 1,
+      "category": "intermediate",
+      "unlockedLevel": 1,
+      "bestWpm": 0,
+      "bestAcc": 0,
+      "updatedAt": "2026-07-22T09:10:31.857Z"
+    },
+    {
+      "userId": 1,
+      "category": "advanced",
+      "unlockedLevel": 1,
+      "bestWpm": 0,
+      "bestAcc": 0,
+      "updatedAt": "2026-07-22T09:10:31.857Z"
+    }
+  ],
+  "levelConfig": [
+    {
+      "category": "beginner",
+      "sublevel": 1,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 2,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 3,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 4,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 5,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 6,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 7,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 8,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 9,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 10,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 11,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 12,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 13,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 14,
+      "enabled": true
+    },
+    {
+      "category": "beginner",
+      "sublevel": 15,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 1,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 2,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 3,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 4,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 5,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 6,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 7,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 8,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 9,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 10,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 11,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 12,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 13,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 14,
+      "enabled": true
+    },
+    {
+      "category": "intermediate",
+      "sublevel": 15,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 1,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 2,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 3,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 4,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 5,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 6,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 7,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 8,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 9,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 10,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 11,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 12,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 13,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 14,
+      "enabled": true
+    },
+    {
+      "category": "advanced",
+      "sublevel": 15,
+      "enabled": true
+    }
+  ],
+  "events": [
+    {
+      "key": "independence",
+      "name": "Independence Day Competition",
+      "enabled": true
+    },
+    {
+      "key": "republic",
+      "name": "Republic Day Competition",
+      "enabled": false
+    }
+  ],
+  "notices": [
+    {
+      "id": 2,
+      "text": "Register your name for independance day before 10th august",
+      "active": true,
+      "createdAt": "2026-07-22T09:13:15.767Z"
+    }
+  ],
+  "_seq": {
+    "users": 2,
+    "notices": 3
+  }
+}
